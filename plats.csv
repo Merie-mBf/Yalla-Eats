@@ -1,0 +1,21 @@
+nom,categorie,prix,temps_preparation,calories,nombre_commandes,date_ajout,restaurant_id
+Tajine poulet citron,Tajine,65.0,45,650,35,2026-01-10,1
+Tajine viande pruneaux,Tajine,85.0,60,780,28,2026-02-15,1
+Tajine kefta oeufs,Tajine,58.0,40,620,39,2026-03-20,1
+Couscous royal,Couscous,90.0,70,850,42,2026-01-18,1
+Couscous legumes,Couscous,55.0,55,620,31,2026-02-22,1
+Pastilla poulet,Pastilla,75.0,50,720,24,2026-03-12,1
+Pastilla fruits de mer,Pastilla,95.0,55,760,19,2026-04-17,1
+Pizza Margherita,Pizza,55.0,20,700,60,2026-01-25,2
+Pizza quatre fromages,Pizza,75.0,25,850,48,2026-02-10,2
+Burger classique,Burger,50.0,20,720,75,2026-03-08,3
+Cheeseburger,Burger,62.0,25,800,51,2026-04-25,3
+Salade Cesar,Salade,45.0,15,350,30,2026-01-12,4
+Salade quinoa,Salade,50.0,20,320,22,2026-02-18,4
+Tiramisu,Dessert,35.0,15,420,37,2026-03-15,2
+Salade de fruits,Dessert,28.0,10,160,29,2026-04-20,4
+Jus d'orange frais,Boisson,20.0,5,120,50,2026-01-26,4
+Smoothie fruits rouges,Boisson,30.0,10,180,40,2026-02-26,4
+Harira marocaine,Soupe,20.0,25,180,55,2026-03-26,1
+Soupe de legumes,Soupe,25.0,30,210,33,2026-04-26,1
+Pizza vegetarienne,Pizza,62.0,25,680,34,2026-05-23,2

@@ -8,8 +8,7 @@ CREATE DATABASE yallaeats;
 \l;
 
 --creation de colomun typecuisine par enum
-CREATE TYPE type_cuisine AS ENUM ('marocaine','italienne','stre
-etfood','healthy', 'dessert');
+CREATE TYPE type_cuisine AS ENUM ('marocaine','italienne','street_food','healthy', 'dessert');
 
 --creation de tableau restaurants
 create table restaurants(
@@ -22,6 +21,9 @@ date_inscription DATE DEFAULT CURRENT_DATE);
 
 --affichage de tableau restaurants
 \d restaurants;
+
+--creation de colomun categorie par enum
+CREATE TYPE categorie AS ENUM ('Tajine','Couscous','Pastilla','Pizza', 'Burger', 'Salade', 'Dessert', 'Boisson', 'Soupe');
 
 --creation de tableau plats
 CREATE TABLE plats(
