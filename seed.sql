@@ -6,11 +6,13 @@ VALUES('Dar Tajine', 'amine', 'marocaine', FALSE),
 ('Healthy Life', 'sara', 'healthy', TRUE),
 ('Sweet House', 'imane', 'dessert', TRUE);
 
---affichage de donnees enrrgistrer dans restaurants
+--affichage de donnees enrrgistrer dans restaurants/calcul de total
 SELECT * FROM restaurants;
+SELECT COUNT(*) FROM restaurants;
 
 --insertion de 20 plats : 5 catégories, prix variés et dates réparties sur plusieurs mois.
  \copy plats(nom, categorie, prix, temps_preparation, calories, nombre_commandes, date_ajout, restaurant_id) FROM '/tmp/plats.csv' WITH (FORMAT CSV, HEADER TRUE, DELIMITER ',');
 
- --affichage de donnees enrrgistrer dans restaurants
+ --affichage de donnees enrrgistrer dans restaurants/calcul de total
 SELECT * FROM plats;
+SELECT COUNT(*) FROM plats;
