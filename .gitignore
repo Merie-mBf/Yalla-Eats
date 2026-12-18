@@ -1,3 +1,2 @@
-# Docker volumes
-pgadmin_data/
 pgdata/
+pgadmin_data/
